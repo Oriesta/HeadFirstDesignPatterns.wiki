@@ -1,1 +1,4 @@
-Welcome to the HeadFirstDesignPatterns wiki!
+Welcome to the HeadFirstDesignPatterns wiki or whatever
+
+
+
